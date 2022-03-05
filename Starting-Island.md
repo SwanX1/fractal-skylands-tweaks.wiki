@@ -1,0 +1,1 @@
+The starting island is a simple island with a "fancy" oak tree, grass/dirt layer 2-3 blocks deep, the rest of the ground is andesite and stone (varied using simplex noise).
