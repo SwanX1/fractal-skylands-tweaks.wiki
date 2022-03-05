@@ -30,11 +30,11 @@ Note: Not all options have to be present in the config NBT, those which aren't t
 
 ```json5
 {
- // This defines the radius of the island
+ // This defines the radius of the island.
  radius: 8.0d,
- // This defines options for the surface builder
+ // This defines options for the surface builder.
  surface: {
-  // Defines the blocks that will be used 
+  // Defines the blocks that will be used.
   blocks: [
    // Blocks are in ascending order, the last block is the top block.
    "minecraft:coarse_dirt",
@@ -43,7 +43,7 @@ Note: Not all options have to be present in the config NBT, those which aren't t
   ],
   // Determines if blocks are random or layered.
   blocksAreRandom: 0b,
-  // Scale of the noise used to generate the surface, anything between 0.1 and 0.0001 should be fine
+  // Scale of the noise used to generate the surface, anything between 0.1 and 0.0001 should be fine.
   noiseScale: 1.0d,
   // Multiplier of the height, set to 0 if you want a flat surface.
   // It's supposed to be named heightMultiplier, but hasn't been fixed in the code. Keep it as-is.
