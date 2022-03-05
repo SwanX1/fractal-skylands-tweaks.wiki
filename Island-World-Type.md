@@ -1,6 +1,8 @@
 The island world type is simple:
  - ID: `fractalskylandstweaks:skyblock_world_type`
  - Terrain generation: doesn't generate any terrain
+ - Biome provider: Static (`fractalskylandstweaks:static_biome_provider`)
+ - Chunk generator: Island (`island_chunk_generator`), currently doesn't actually generate anything
  - Biomes:
    - Overworld: Plains (`minecraft:plains`)
    - The Nether: Nether Wastes (`minecraft:nether_wastes`)
