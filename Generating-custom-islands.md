@@ -25,8 +25,8 @@ The custom island cross section in the image is generated using this command:<br
 `/skyblock generate island {surface:{depthMultiplier:0.1d,noiseScale:0.0025d,blocks:["minecraft:diorite","minecraft:granite"]},base:{blocks:["minecraft:stone","minecraft:obsidian"]}}`
 
 #### Config
-The config is in NBT format, and you can get the default config using the `/skyblock getstructureconfig island` command.
-
+The config is in NBT format, and you can get the default config using the `/skyblock getstructureconfig island` command.<br>
+Note: Not all options have to be present in the config NBT, those which aren't there will be replaced with the defaults.
 
 ```json5
 {
