@@ -45,7 +45,8 @@ Note: Not all options have to be present in the config NBT, those which aren't t
   blocksAreRandom: 0b,
   // Scale of the noise used to generate the surface, anything between 0.1 and 0.0001 should be fine
   noiseScale: 1.0d,
-  // Multiplier of the height (confusing, since it's a depthMultiplier), set to 0 if you want a flat surface.
+  // Multiplier of the height, set to 0 if you want a flat surface.
+  // It's supposed to be named heightMultiplier, but hasn't been fixed in the code. Keep it as-is.
   depthMultiplier: 0.0d
  },
  // This defines options for the base builder, the options do the same thing.
