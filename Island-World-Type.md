@@ -8,5 +8,5 @@ The island world type is simple:
    - The Nether: Nether Wastes (`minecraft:nether_wastes`)
    - The End: End (`minecraft:the_end`)
  - Structures:<br>
-   No structures _should_ generate, but who knows, maybe by some miracle they generate ¯\\\_(ツ)\_/¯<br>
-   The only structure that generates (in all world types, will be fixed) is a starting island
+   Structures do generate if they aren't disabled under "More World Settings"<br>
+   The only terrain feature that generates (in all world types, will be fixed) is a starting island
