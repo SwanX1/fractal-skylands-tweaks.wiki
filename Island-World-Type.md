@@ -1,4 +1,5 @@
 The island world type is simple:
+ - ID: `fractalskylandstweaks:skyblock_world_type`
  - Terrain generation: doesn't generate any terrain
  - Biomes:
    - Overworld: Plains (`minecraft:plains`)
