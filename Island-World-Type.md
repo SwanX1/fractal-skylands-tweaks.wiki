@@ -9,4 +9,4 @@ The island world type is simple:
    - The End: End (`minecraft:the_end`)
  - Structures:<br>
    Structures do generate if they aren't disabled under "More World Settings"<br>
-   The only terrain feature that generates (in all world types, will be fixed) is a starting island
+   The only terrain feature that generates (in all world types, will be fixed) is a [starting island](../Islands#starting-island)
