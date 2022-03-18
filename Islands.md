@@ -30,7 +30,7 @@ Note: Not all options have to be present in the config NBT, those which aren't t
 
 ```json5
 {
- // This defines options for the island's shape,
+ // This defines options for the island's shape
  shape: {
   // Defines the radius of the island
   radius: 8d,
