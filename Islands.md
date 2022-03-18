@@ -22,7 +22,7 @@ You can generate a starting island using the `/skyblock generate start_island` c
 You can generate custom islands using the `/skyblock generate island <config>` command (see config options below).
 
 The custom island cross section in the image is generated using this command:<br>
-`/skyblock generate island {surface:{depthMultiplier:0.1d,noiseScale:0.0025d,blocks:["minecraft:diorite","minecraft:granite"]},base:{blocks:["minecraft:stone","minecraft:obsidian"]}}`
+`/skyblock generate island {shape:{radius:8d,noiseMultiplier:0d},surface:{heightMultiplier:0.1d,noiseScale:0.0025d,blocks:["minecraft:diorite","minecraft:granite"]},base:{blocks:["minecraft:stone","minecraft:obsidian"]}}`
 
 #### Config
 The config is in NBT format, and you can get the default config using the `/skyblock getstructureconfig island` command.<br>
@@ -30,8 +30,16 @@ Note: Not all options have to be present in the config NBT, those which aren't t
 
 ```json5
 {
- // This defines the radius of the island.
- radius: 8.0d,
+ // This defines options for the island's shape,
+ shape: {
+  // Defines the radius of the island
+  radius: 8d,
+  // Defines the noisiness of the deformations for the shape of the island
+  noiseScale: 0.1d,
+  // Defines the amplitude of the noise used to deform the shape of the island (base noise scale ranges from -1 to 1 blocks)
+  // Set this to 0d if you don't want any deformations and to keep it as a pure circle
+  noiseMultiplier: 1.2d
+ },
  // This defines options for the surface builder.
  surface: {
   // Defines the blocks that will be used.
@@ -43,11 +51,10 @@ Note: Not all options have to be present in the config NBT, those which aren't t
   ],
   // Determines if blocks are random or layered.
   blocksAreRandom: 0b,
-  // Scale of the noise used to generate the surface, anything between 0.1 and 0.0001 should be fine.
+  // Scale of the noise used to generate the surface, anything between 0.1d and 0.0001d should be fine.
   noiseScale: 1.0d,
-  // Multiplier of the height, set to 0 if you want a flat surface.
-  // It's supposed to be named heightMultiplier, but hasn't been fixed in the code. Keep it as-is.
-  depthMultiplier: 0.0d
+  // Multiplier of the height, set to 0d if you want a flat surface.
+  heightMultiplier: 0.0d
  },
  // This defines options for the base builder, the options do the same thing.
  base: {
