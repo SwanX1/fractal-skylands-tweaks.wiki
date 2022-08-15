@@ -3,7 +3,7 @@ In order to make some drops dependent on tetra's tool level, a new loot conditio
 It's JSON structure is as such:
 ```json5
 {
-  "type": "fractalskylandstweaks:tetra_tool_level",
+  "condition": "fractalskylandstweaks:tetra_tool_level",
   "level": 1,
   "compare_type": "greater_or_equal",
   "must_be_double_headed": false,
