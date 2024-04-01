@@ -1,4 +1,4 @@
-# `/skyblock generate`
+# ~~`/skyblock generate`~~ THIS IS NOW OBSOLETE
 
 This command always offloads the generation to a new thread, to not cause any overly large lag.<br>
 Using this command you can generate some features:
